@@ -1,0 +1,14 @@
+git config user.name
+git config user.email
+
+git config --list
+
+git init
+git add testing.py / git add .
+git rm --cached testing.py (Unstaged Back from Added)
+
+rm testing.py (File Deleted from Terminal)
+git restore testing.py
+
+
+
